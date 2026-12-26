@@ -1,0 +1,8 @@
+test_id,test_case,expected,observed,pass_fail,evidence,Explanation,Observed Duplicates or Missing Values
+T01,Order Id,525,500,fail,Picture,"I looked for the duplicates using excel by going
+to the home tab -> conditinal formatting -> Highlight cell rules -> Duplicate values to highlight all the duplicate values in order_id column by coloring it with a light red background. Then I filter it to have the duplicate records at the top of that column by going to the Data tab -> click on Sort and then sorting it by cell color",25 Duplicates
+T02,Valid Date Input,500,488,fail,Picture,"I looked for the invalid date using excel by going
+to the home tab and clicking on the Find and Select button and then click on the Find button to search for all invalid dates and colored it light yellow. Then I filter it to have the invalid dates at the top of that column by going to the Data tab -> click on Sort and then sorting it by cell color",12 invalid date format
+T03,Categories,4,8,fail,Picture,I looked for the duplicates categories using excel by highlighting the all records in the category column and then grouping the records using the unique function in excel.,4 Duplicated Category
+T04,Unit Price,500,491,fail,Picture,"I looked for the missing unit price using excel by going
+to the home tab and clicking on the Find and Select button and then click on the Replace button to search for all empty records in Unit Price Column and replaced it with ## and colored it with a red text. Then I filter it to have the ## records at the top of that column by going to the Data tab -> click on Sort and then sorting it by cell color",9 missing unit price
